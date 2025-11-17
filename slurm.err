@@ -1,0 +1,183 @@
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+malloc(): invalid size (unsorted)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+Fatal glibc error: malloc.c:2492 (sysmalloc): assertion failed: (old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)
+
+Program received signal SIGABRT: Process abort signal.
+
+Backtrace for this error:
+#0  0x7ff75d8238a0 in ???
+#1  0x7ff75d822a45 in ???
+#2  0x7ff75d43ebef in ???
+#3  0x7ff75d48bedc in ???
+#4  0x7ff75d43eb45 in ???
+#5  0x7ff75d428832 in ???
+#6  0x7ff75d429171 in ???
+#7  0x7ff75d4375a6 in ???
+#8  0x7ff75d498579 in ???
+#9  0x7ff75d4994ca in ???
+#10  0x7ff75d499d98 in ???
+#11  0x40d9f4 in ???
+#12  0x42db15 in ???
+#13  0x442d64 in ???
+#14  0x442e9b in ???
+#15  0x7ff75d4295cf in ???
+#16  0x7ff75d42967f in ???
+#17  0x402344 in ???
+#18  0xffffffffffffffff in ???
+#0  0x7fc17a4238a0 in ???
+#1  0x7fc17a422a45 in ???
+#2  0x7fc17a03ebef in ???
+#3  0x7fc17a08bedc in ???
+#4  0x7fc17a03eb45 in ???
+#5  0x7fc17a028832 in ???
+#6  0x7fc17a029171 in ???
+#7  0x7fc17a0375a6 in ???
+#8  0x7fc17a098579 in ???
+#9  0x7fc17a0994ca in ???
+#10  0x7fc17a099d98 in ???
+#11  0x40d9f4 in ???
+#12  0x42db15 in ???
+#13  0x442d64 in ???
+#14  0x442e9b in ???
+#15  0x7fc17a0295cf in ???
+#16  0x7fc17a02967f in ???
+#17  0x402344 in ???
+#18  0xffffffffffffffff in ???
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+#0  0x7fad61a238a0 in ???
+#1  0x7fad61a22a45 in ???
+#2  0x7fad6163ebef in ???
+#3  0x7fad6168bedc in ???
+#4  0x7fad6163eb45 in ???
+#5  0x7fad61628832 in ???
+#6  0x7fad61629171 in ???
+#7  0x7fad616375a6 in ???
+#8  0x7fad61698579 in ???
+#9  0x7fad616994ca in ???
+#10  0x7fad61699d98 in ???
+#11  0x40d9f4 in ???
+#12  0x42db15 in ???
+#13  0x442d64 in ???
+#14  0x442e9b in ???
+#15  0x7fad616295cf in ???
+#16  0x7fad6162967f in ???
+#17  0x402344 in ???
+#18  0xffffffffffffffff in ???
+#0  0x7fe8d12238a0 in ???
+#1  0x7fe8d1222a45 in ???
+#2  0x7fe8d0e3ebef in ???
+#3  0x7fe8d0e8bedc in ???
+#4  0x7fe8d0e3eb45 in ???
+#5  0x7fe8d0e28832 in ???
+#6  0x7fe8d0e29171 in ???
+#7  0x7fe8d0e375a6 in ???
+#8  0x7fe8d0e98579 in ???
+#9  0x7fe8d0e994ca in ???
+#10  0x7fe8d0e99d98 in ???
+#11  0x40d9f4 in ???
+#12  0x42db15 in ???
+#13  0x442d64 in ???
+#14  0x442e9b in ???
+#15  0x7fe8d0e295cf in ???
+#16  0x7fe8d0e2967f in ???
+#17  0x402344 in ???
+#18  0xffffffffffffffff in ???
+--------------------------------------------------------------------------
+mpirun noticed that process rank 19 with PID 2179183 on node dcc-core-11 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------

@@ -1,0 +1,507 @@
+OpenMPI/4.1.6
+ results/param_2.00000/checkpoint.bin                                                                                                                                                                                                                            
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ t=   3.5720436201728628E-002
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ weight(17,46,100) =   0.0000000000000000     
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ triadFlag(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ outsideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ insideCutCell(17,46,100) =           0
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CxVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ CyVals(17,46,100) =   0.0000000000000000     
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Loaded .bin files for bf=   2.0000000000000000       kLength=         115
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ Loaded .bin files for bf=   2.0000000000000000       kLength=         115
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+ External forcing at index 8 is    27761849.490158156     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ kVals=   1.0000000000000000E-002   1.1450475699382819E-002   1.3111339374215644E-002   1.5013107289081735E-002   1.7190722018585746E-002   1.9684194472866123E-002   2.2539339047347912E-002   2.5808615404180755E-002   2.9552092352028880E-002   3.3838551534282356E-002   3.8746751204561329E-002   4.4366873309786142E-002   5.0802180469130237E-002   5.8170913293743617E-002   6.6608462908091623E-002   7.6269858590234496E-002   8.7332616238284394E-002  0.10000000000000007       0.11450475699382827       0.13111339374215655       0.15013107289081748       0.17190722018585761       0.19684194472866140       0.22539339047347931       0.25808615404180779       0.29552092352028908       0.33838551534282385       0.38746751204561364       0.44366873309786181       0.50802180469130287       0.58170913293743676       0.66608462908091692       0.76269858590234574       0.87332616238284488        1.0000000000000018        1.1450475699382838        1.3111339374215667        1.5013107289081762        1.7190722018585778        1.9684194472866159        2.2539339047347955        2.5808615404180806        2.9552092352028940        3.3838551534282422        3.8746751204561405        4.4366873309786232        5.0802180469130338        5.8170913293743736        6.6608462908091761        7.6269858590234652        8.7332616238284579        10.000000000000028        11.450475699382851        13.111339374215682        15.013107289081779        17.190722018585795        19.684194472866178        22.539339047347976        25.808615404180827        29.552092352028964        33.838551534282452        38.746751204561441        44.366873309786271        50.802180469130384        58.170913293743787        66.608462908091823        76.269858590234719        87.332616238284658        100.00000000000038        114.50475699382862        131.11339374215694        150.13107289081793        171.90722018585814        196.84194472866201        225.39339047348003        258.08615404180858        295.52092352029001        338.38551534282493        387.46751204561485        443.66873309786325        508.02180469130445        581.70913293743854        666.08462908091894        762.69858590234810        873.32616238284754        1000.0000000000049        1145.0475699382873        1311.1339374215706        1501.3107289081806        1719.0722018585827        1968.4194472866216        2253.9339047348017        2580.8615404180873        2955.2092352029017        3383.8551534282510        3874.6751204561506        4436.6873309786342        5080.2180469130462        5817.0913293743879        6660.8462908091924        7626.9858590234835        8733.2616238284791        10000.000000000053        11450.475699382878        13111.339374215713        15013.107289081816        17190.722018585839        19684.194472866231        22539.339047348036        25808.615404180895        29552.092352029042        33838.551534282538        38746.751204561537        44366.873309786381        50802.180469130508     
+ External forcing at index 8 is    27761849.490158156     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+ Initialization complete: bf =   2.0000000000000000      , Pr =   1.0000000000000000       kLength =         115
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+ bf =    2.0000000000000000     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ Q11(1,17,46,100) =           0
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ External forcing at index 8 is    27761849.490158156     
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+  nu =    5.0000000000000003E-002
+ External forcing at index 8 is    27761849.490158156     
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ Q11(1,17,46,100) =           0
+ Q11(1,17,46,100) =           0
+ bf =    2.0000000000000000     
+ bf =    2.0000000000000000     
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+  nu =    5.0000000000000003E-002
+ L =    10.000000000000000       Re_taylor =    875.68284600108836     
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+  nu =    5.0000000000000003E-002
+   1.0000000000000000E-002
+ External forcing at index 8 is    27761849.490158156     
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ All data broadcast complete — entering time loop.
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ t30=   2.9767051706939756E-002
+ amount of steps needed for 10 nt is      3072972
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ TauL0    9.9223505689799191E-004  t=   3.5720436201728628E-002  tStar=   35.999973951132951       tRestart=   3.5720436201728628E-002  t0=   2.9767051706939756E-002
+ ExtForcing(16) =    7.1165474485573910       on processor rank            8
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            2
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           15
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           19
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            3
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            1
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           16
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           17
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            9
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           10
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            6
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           14
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           18
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           11
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            0
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            4
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           13
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            5
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank           12
+ Entering do while time loop, h =    3.8746751204560852E-008
+ ExtForcing(16) =    7.1165474485573910       on processor rank            7
+ Entering do while time loop, h =    3.8746751204560852E-008
+ rank           12  made it to ln 177 timeRoutines
+ KJ           73  START TwoD_MidpointTest, kLength=         115
+ KJ           73  E0 allocated?  F
+ KJ           73  Need to allocate
+ KJ           73  Allocating E0(         115 )
+ KJ           73  E0 allocated successfully
+ KJ           73  Allocating E0T(         115 )
+ rank            8  made it to ln 177 timeRoutines
+ KJ           49  START TwoD_MidpointTest, kLength=         115
+ KJ           49  E0 allocated?  F
+ KJ           49  Need to allocate
+ KJ           49  Allocating E0(         115 )
+ KJ           49  E0 allocated successfully
+ KJ           49  Allocating E0T(         115 )
+ rank            2  made it to ln 177 timeRoutines
+ KJ           13  START TwoD_MidpointTest, kLength=         115
+ KJ           13  E0 allocated?  F
+ rank           15  made it to ln 177 timeRoutines
+ KJ           91  START TwoD_MidpointTest, kLength=         115
+ KJ           91  E0 allocated?  F
+ KJ           91  Need to allocate
+ KJ           91  Allocating E0(         115 )
+ rank           19  made it to ln 177 timeRoutines
+ KJ          111  START TwoD_MidpointTest, kLength=         115
+ KJ          111  E0 allocated?  F
+ KJ          111  Need to allocate
+ KJ          111  Allocating E0(         115 )
+ KJ          111  E0 allocated successfully
+ KJ          111  Allocating E0T(         115 )
+ rank            3  made it to ln 177 timeRoutines
+ KJ           19  START TwoD_MidpointTest, kLength=         115
+ KJ           19  E0 allocated?  F
+ KJ           19  Need to allocate
+ KJ           19  Allocating E0(         115 )
+ KJ           19  E0 allocated successfully
+ rank            1  made it to ln 177 timeRoutines
+ KJ            7  START TwoD_MidpointTest, kLength=         115
+ KJ            7  E0 allocated?  F
+ KJ            7  Need to allocate
+ KJ            7  Allocating E0(         115 )
+ KJ            7  E0 allocated successfully
+ rank           16  made it to ln 177 timeRoutines
+ KJ           96  START TwoD_MidpointTest, kLength=         115
+ KJ           96  E0 allocated?  F
+ KJ           96  Need to allocate
+ KJ           96  Allocating E0(         115 )
+ KJ           96  E0 allocated successfully
+ KJ           96  Allocating E0T(         115 )
+ rank           17  made it to ln 177 timeRoutines
+ KJ          101  START TwoD_MidpointTest, kLength=         115
+ KJ          101  E0 allocated?  F
+ KJ          101  Need to allocate
+ KJ          101  Allocating E0(         115 )
+ KJ          101  E0 allocated successfully
+ rank            9  made it to ln 177 timeRoutines
+ KJ           55  START TwoD_MidpointTest, kLength=         115
+ KJ           55  E0 allocated?  F
+ KJ           55  Need to allocate
+ KJ           55  Allocating E0(         115 )
+ KJ           55  E0 allocated successfully
+ KJ           55  Allocating E0T(         115 )
+ rank           10  made it to ln 177 timeRoutines
+ KJ           61  START TwoD_MidpointTest, kLength=         115
+ KJ           61  E0 allocated?  F
+ KJ           61  Need to allocate
+ KJ           61  Allocating E0(         115 )
+ KJ           61  E0 allocated successfully
+ KJ           61  Allocating E0T(         115 )
+ rank            6  made it to ln 177 timeRoutines
+ KJ           37  START TwoD_MidpointTest, kLength=         115
+ KJ           37  E0 allocated?  F
+ KJ           37  Need to allocate
+ KJ           37  Allocating E0(         115 )
+ KJ           37  E0 allocated successfully
+ KJ           37  Allocating E0T(         115 )
+ rank           14  made it to ln 177 timeRoutines
+ KJ           85  START TwoD_MidpointTest, kLength=         115
+ KJ           85  E0 allocated?  F
+ KJ           85  Need to allocate
+ KJ           85  Allocating E0(         115 )
+ KJ           85  E0 allocated successfully
+ KJ           85  Allocating E0T(         115 )
+ rank           18  made it to ln 177 timeRoutines
+ KJ          106  START TwoD_MidpointTest, kLength=         115
+ KJ          106  E0 allocated?  F
+ KJ          106  Need to allocate
+ KJ          106  Allocating E0(         115 )
+ KJ          106  E0 allocated successfully
+ KJ          106  Allocating E0T(         115 )
+ rank           11  made it to ln 177 timeRoutines
+ KJ           67  START TwoD_MidpointTest, kLength=         115
+ KJ           67  E0 allocated?  F
+ KJ           67  Need to allocate
+ KJ           67  Allocating E0(         115 )
+ KJ           67  E0 allocated successfully
+ KJ           67  Allocating E0T(         115 )
+ rank            0  made it to ln 177 timeRoutines
+ KJ            1  START TwoD_MidpointTest, kLength=         115
+ KJ            1  E0 allocated?  F
+ KJ            1  Need to allocate
+ KJ            1  Allocating E0(         115 )
+ KJ            1  E0 allocated successfully
+ KJ            1  Allocating E0T(         115 )
+ rank            4  made it to ln 177 timeRoutines
+ KJ           25  START TwoD_MidpointTest, kLength=         115
+ KJ           25  E0 allocated?  F
+ KJ           25  Need to allocate
+ KJ           25  Allocating E0(         115 )
+ KJ           25  E0 allocated successfully
+ KJ           25  Allocating E0T(         115 )
+ rank           13  made it to ln 177 timeRoutines
+ KJ           79  START TwoD_MidpointTest, kLength=         115
+ KJ           79  E0 allocated?  F
+ KJ           79  Need to allocate
+ KJ           79  Allocating E0(         115 )
+ KJ           79  E0 allocated successfully
+ KJ           79  Allocating E0T(         115 )
+ rank            5  made it to ln 177 timeRoutines
+ KJ           31  START TwoD_MidpointTest, kLength=         115
+ KJ           31  E0 allocated?  F
+ KJ           31  Need to allocate
+ KJ           31  Allocating E0(         115 )
+ KJ           31  E0 allocated successfully
+ KJ           31  Allocating E0T(         115 )
+ rank            7  made it to ln 177 timeRoutines
+ KJ           43  START TwoD_MidpointTest, kLength=         115
+ KJ           13  Need to allocate
+ KJ           13  Allocating E0(         115 )
+ KJ           13  E0 allocated successfully
+ KJ           13  Allocating E0T(         115 )
+ KJ           91  E0 allocated successfully
+ KJ           91  Allocating E0T(         115 )
+ KJ           19  Allocating E0T(         115 )
+ KJ            7  Allocating E0T(         115 )
+ KJ          101  Allocating E0T(         115 )
+ KJ           43  E0 allocated?  F
+ KJ           43  Need to allocate
+ KJ           43  Allocating E0(         115 )
+ KJ           43  E0 allocated successfully
+ KJ           43  Allocating E0T(         115 )
