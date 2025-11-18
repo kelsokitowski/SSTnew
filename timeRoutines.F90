@@ -94,6 +94,10 @@ contains
     allocate(Enew(kLength),EHdirNew(kLength),EHpolNew(kLength),ETnew(kLength),ETHnew(kLength),Fnew(kLength))
     Enew = v_1; EHdirNew = v_2; EHpolNew = v_3; ETnew = v_4; ETHnew = v_5; Fnew = v_6
 
+    ! Broadcast initial state to all ranks
+    call bcast6(E,EHdir,EHpol,ET,ETH,F,comm)
+    call bcast6(v_1,v_2,v_3,v_4,v_5,v_6,comm)
+
     ! Time scales & storage cadence (match MATLAB semantics)
     TauL0 = t / tStar                      ! (t/TauL0)/t = TauL0^{-1} -> so TauL0 = t/tStar
 
